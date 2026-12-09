@@ -1,0 +1,24 @@
+---
+import { useI18n } from '../i18n';
+const { t, tr } = useI18n(Astro.url);
+const items = tr<{ title: string; body: string }[]>('extraServices.items');
+---
+
+<section class="section-pad bg-white">
+  <div class="container-page">
+    <div class="mx-auto max-w-2xl text-center" data-reveal="fade-up">
+      <p class="eyebrow justify-center">{t('extraServices.eyebrow')}</p>
+      <h2 class="mt-3 text-3xl font-semibold sm:text-4xl">{t('extraServices.title')}</h2>
+      <p class="mt-4 text-base text-charcoal-soft">{t('extraServices.subtitle')}</p>
+    </div>
+
+    <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4" data-reveal-stagger>
+      {items.map((item) => (
+        <div class="rounded-xl2 bg-warm-50 p-6 shadow-card">
+          <h3 class="text-base font-semibold">{item.title}</h3>
+          <p class="mt-2 text-sm text-charcoal-soft leading-relaxed">{item.body}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

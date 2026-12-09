@@ -1,5 +1,8 @@
 ---
 import { SITE, whatsappLink } from '../lib/site';
+import { useI18n } from '../i18n';
+const { t, l, lang } = useI18n(Astro.url);
+import { basePath, localizePath } from '../i18n';
 
 const navLinks = [
   { href: '/', key: 'nav.home' },
@@ -9,13 +12,18 @@ const navLinks = [
   { href: '/reviews', key: 'nav.reviews' },
   { href: '/contact', key: 'nav.contact' },
 ];
-const currentPath = Astro.url.pathname;
+// Path without the language prefix, e.g. "/about/".
+const currentPath = basePath(Astro.url.pathname);
+// Same page in the other language, used by the language toggle.
+const otherLang = lang === 'zh' ? 'en' : 'zh';
+const otherLangHref = localizePath(currentPath.startsWith('/404') ? '/' : currentPath, otherLang);
+const toggleLabel = lang === 'zh' ? 'EN' : '中文';
 ---
 
 <header class="fixed inset-x-0 top-0 z-50 bg-brand-red shadow-card overflow-visible">
   <div class="container-page relative flex h-20 items-center justify-between overflow-visible lg:h-24">
     <a
-      href="/"
+      href={l('/')}
       class="hero-logo-anchor relative z-20 flex h-20 w-[10.5rem] shrink-0 items-start sm:h-[4.75rem] sm:w-[11.5rem] lg:h-24 lg:w-[14.5rem]"
     >
       <img
@@ -28,20 +36,18 @@ const currentPath = Astro.url.pathname;
     <nav class="hidden items-center gap-8 lg:flex">
       {navLinks.map((link) => (
         <a
-          href={link.href}
-          data-i18n={link.key}
+          href={l(link.href)}
           class:list={[
             'text-sm font-medium tracking-wide transition-colors hover:text-white',
             currentPath === link.href ? 'text-white underline underline-offset-8' : 'text-white/80',
           ]}
-        >
-        </a>
+        >{t(link.key)}</a>
       ))}
     </nav>
 
     <div class="hidden items-center gap-4 lg:flex">
-      <button data-lang-toggle class="rounded-full border border-white/40 px-4 py-2 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10">中文</button>
-      <a href={whatsappLink('Hello! Can I get more info on this?')} target="_blank" rel="noopener" data-i18n="nav.cta" class="nav-cta"></a>
+      <button data-lang-toggle data-lang-target={otherLang} data-lang-href={otherLangHref} class="rounded-full border border-white/40 px-4 py-2 text-sm font-semibold text-white transition hover:border-white hover:bg-white/10">{toggleLabel}</button>
+      <a href={whatsappLink('Hello! Can I get more info on this?')} target="_blank" rel="noopener" class="nav-cta">{t('nav.cta')}</a>
     </div>
 
     <button id="mobile-menu-btn" class="relative z-10 flex h-10 w-10 flex-col items-center justify-center gap-1.5 lg:hidden" aria-label="Toggle menu" aria-expanded="false">
@@ -56,17 +62,16 @@ const currentPath = Astro.url.pathname;
       <div class="flex flex-col gap-1 py-4">
         {navLinks.map((link) => (
           <a
-            href={link.href}
-            data-i18n={link.key}
+            href={l(link.href)}
             class:list={[
               'rounded-lg px-3 py-3 text-base font-medium transition-colors',
               currentPath === link.href ? 'bg-white/15 text-white' : 'text-white/85 hover:bg-white/10 hover:text-white',
             ]}
-          ></a>
+          >{t(link.key)}</a>
         ))}
         <div class="mt-3 flex items-center gap-3 px-3">
-          <button data-lang-toggle class="rounded-full border border-white/40 px-4 py-2 text-sm font-semibold text-white">中文</button>
-          <a href={whatsappLink('Hello! Can I get more info on this?')} target="_blank" rel="noopener" data-i18n="nav.cta" class="nav-cta flex-1"></a>
+          <button data-lang-toggle data-lang-target={otherLang} data-lang-href={otherLangHref} class="rounded-full border border-white/40 px-4 py-2 text-sm font-semibold text-white">{toggleLabel}</button>
+          <a href={whatsappLink('Hello! Can I get more info on this?')} target="_blank" rel="noopener" class="nav-cta flex-1">{t('nav.cta')}</a>
         </div>
       </div>
     </nav>

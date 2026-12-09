@@ -1,7 +1,11 @@
 export const SITE = {
   name: 'Kiarich Maid Agency',
   legalName: 'Agensi Pekerjaan Kiarich Sdn Bhd',
+  /** Companies Commission of Malaysia (SSM) registration, per the SSM company profile. */
+  registrationNo: '200201030243 (597906-D)',
+  foundingDate: '2002-11-06',
   phoneDisplay: '06-954 2058 / 012-666 2058',
+  phoneIntl: '+60 6-954 2058',
   phoneHref: 'tel:60126060315',
   whatsappNumber: '60126060315',
   whatsappHref: 'https://wa.me/60126060315',
@@ -19,7 +23,8 @@ export const SITE = {
     years: '20+',
     maid: '5000+',
     family: '5000+',
-    corporate: '5000+',
+    /** Longest warranty period offered (Indonesian maid package: 6 months). */
+    warranty: '180',
   },
 };
 

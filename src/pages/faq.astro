@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import CTABanner from '../components/CTABanner.astro';
+import FaqList from '../components/FaqList.astro';
+import { faq, faqAnswerText } from '../data/faq';
+import { useI18n } from '../i18n';
+const { lang } = useI18n(Astro.url);
+const groups = faq[lang];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: groups.flatMap((group) =>
+    group.items.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: faqAnswerText(item) },
+    })),
+  ),
+};
+---
+
+<BaseLayout page="faq" jsonLd={[faqSchema]}>
+  <PageHero titleKey="faqPage.hero" subtitleKey="faqPage.heroSubtitle" />
+
+  <section class="section-pad bg-warm-50">
+    <div class="container-page grid max-w-3xl gap-14">
+      {groups.map((group) => (
+        <div id={group.id} class="scroll-mt-28">
+          <h2 class="mb-6 text-2xl font-semibold sm:text-3xl" data-reveal="fade-up">{group.title}</h2>
+          <FaqList items={group.items} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <CTABanner />
+</BaseLayout>

@@ -6,7 +6,11 @@
     "process": "Hiring Process",
     "reviews": "Reviews",
     "contact": "Contact Us",
-    "cta": "WhatsApp Us"
+    "cta": "WhatsApp Us",
+    "packages": "Packages & Warranty",
+    "faq": "FAQ",
+    "documents": "Required Documents",
+    "guides": "Guides"
   },
   "hero": {
     "eyebrow": "Above 20 Years of Trust & Professionalism",
@@ -19,7 +23,8 @@
     "years": "Years of Experience",
     "maid": "Maids Placed",
     "family": "Families Served",
-    "corporate": "Corporate Clients"
+    "corporate": "Corporate Clients",
+    "warranty": "Days Warranty (Up To)"
   },
   "aboutSnapshot": {
     "eyebrow": "Who We Are",
@@ -72,13 +77,34 @@
     "subtitle": "From selection to handover — we make the process smooth and stress-free.",
     "cta": "Start Your Hiring Journey",
     "steps": [
-      { "title": "Maid Selection", "body": "We send maid profiles directly to you via WhatsApp. Interview videos are available, and personal online interviews can be arranged." },
-      { "title": "Confirmation", "body": "Secure your preferred maid with a deposit to kickstart the hiring process." },
-      { "title": "Job Offer", "body": "Finalise job details and have the candidate sign the Job Offer. A mandatory medical check-up will be conducted in the candidate's home country." },
-      { "title": "Documentation", "body": "Prepare the required documents using our checklist to ensure full compliance with government regulations." },
-      { "title": "Processing", "body": "We manage all submissions to the Labour Department (JTK), Immigration (IMM) and the Embassy to obtain approvals and visas. The entire process takes approximately 2–3 months, depending on government approval timelines." },
-      { "title": "Maid Arrival", "body": "Receive the maid's arrival schedule, final invoice and handover details." },
-      { "title": "Handover", "body": "After orientation and medical clearance, we officially hand over the maid to you." }
+      {
+        "title": "Maid Selection",
+        "body": "We send maid profiles directly to you via WhatsApp. Interview videos are available, and personal online interviews can be arranged."
+      },
+      {
+        "title": "Confirmation",
+        "body": "Secure your preferred maid with a deposit to kickstart the hiring process."
+      },
+      {
+        "title": "Job Offer",
+        "body": "Finalise job details and have the candidate sign the Job Offer. A mandatory medical check-up will be conducted in the candidate's home country."
+      },
+      {
+        "title": "Documentation",
+        "body": "Prepare the required documents using our checklist to ensure full compliance with government regulations."
+      },
+      {
+        "title": "Processing",
+        "body": "We manage all submissions to the Labour Department (JTK), Immigration (IMM) and the Embassy to obtain approvals and visas. The entire process takes approximately 2–3 months, depending on government approval timelines."
+      },
+      {
+        "title": "Maid Arrival",
+        "body": "Receive the maid's arrival schedule, final invoice and handover details."
+      },
+      {
+        "title": "Handover",
+        "body": "After orientation and medical clearance, we officially hand over the maid to you."
+      }
     ]
   },
   "reviews": {
@@ -105,7 +131,9 @@
     "contact": "Contact",
     "follow": "Follow Us",
     "rights": "All rights reserved.",
-    "terms": "Use of this website signifies your agreement to the Terms of Use, Privacy Policy, and use of cookies."
+    "terms": "Use of this website signifies your agreement to the Terms of Use, Privacy Policy, and use of cookies.",
+    "registration": "Company Registration No.",
+    "areas": "Service areas"
   },
   "about": {
     "hero": "About Kiarich",
@@ -118,7 +146,15 @@
     "missionBody": "To build a trusted bridge, precisely matching quality service talents, and fostering a harmonious and mutually beneficial future for employers and job seekers.",
     "visionTitle": "Vision",
     "visionBody": "To become Southeast Asia's leading service talent platform, enabling both employers and job seekers to achieve a better life.",
-    "galleryTitle": "Life at Kiarich"
+    "galleryTitle": "Life at Kiarich",
+    "companyTitle": "Company Information",
+    "companyName": "Registered name",
+    "companyReg": "SSM registration no.",
+    "companyDate": "Incorporated",
+    "companyDateValue": "6 November 2002",
+    "companyNature": "Nature of business",
+    "companyNatureValue": "Private employment agency",
+    "companyAddress": "Business address"
   },
   "servicesPage": {
     "hero": "Our Services",
@@ -147,9 +183,184 @@
     "phoneTitle": "Phone",
     "whatsappTitle": "WhatsApp",
     "socialTitle": "Follow Us",
-    "serviceOptions": ["Household", "Elderly Care", "Children Care", "Specific Services"]
+    "serviceOptions": [
+      "Household",
+      "Elderly Care",
+      "Children Care",
+      "Specific Services"
+    ]
   },
   "lang": {
     "switch": "中文"
+  },
+  "meta": {
+    "home": {
+      "title": "Trusted Maid Agency in Muar, Johor Since 2002",
+      "description": "Kiarich Maid Agency (Agensi Pekerjaan Kiarich Sdn Bhd) has helped Malaysian families hire Indonesian and Filipino maids since 2002 — for housekeeping, child care and elderly care. Clear package prices, warranty terms and support from our Muar, Johor office."
+    },
+    "about": {
+      "title": "About Us — Maid Agency in Muar Since 2002",
+      "description": "Agensi Pekerjaan Kiarich Sdn Bhd was incorporated in 2002 and is based in Muar, Johor. Learn about our story, mission and the team that matches families with trained domestic helpers."
+    },
+    "services": {
+      "title": "Maid Services — Elderly Care, Child Care & Housekeeping",
+      "description": "Indonesian and Filipino maids for elderly care, child care and housekeeping, plus permit renewal, FOMEMA, insurance, counselling and replacement support from Kiarich Maid Agency."
+    },
+    "process": {
+      "title": "Maid Hiring Process in Malaysia — 7 Steps",
+      "description": "How hiring a maid through Kiarich works: selection and online interview, deposit, job offer and medical check, documents, JTK / Immigration / Embassy processing (about 2–3 months), arrival and handover."
+    },
+    "reviews": {
+      "title": "Customer Reviews & Video Testimonials",
+      "description": "Read Google and Facebook reviews and watch videos from families who hired their maid through Kiarich Maid Agency in Muar, Johor."
+    },
+    "contact": {
+      "title": "Contact Us — Muar Office, Phone & WhatsApp",
+      "description": "Contact Kiarich Maid Agency: 27, Jalan Perniagaan, Pusat Perniagaan Kenanga, 84000 Muar, Johor. Call 06-954 2058 / 012-666 2058 or message us on WhatsApp."
+    },
+    "notFound": {
+      "title": "Page Not Found",
+      "description": "The page you are looking for could not be found."
+    },
+    "packages": {
+      "title": "Maid Package Price & Warranty — Indonesian & Filipino",
+      "description": "Kiarich maid package prices: Indonesian maid from RM12,888 with a 6-month warranty, Filipino maid RM14,888 with a 3-month warranty. See what is included, monthly salary and replacement terms."
+    },
+    "faq": {
+      "title": "Maid Hiring FAQ — Cost, Warranty, SOCSO & Permit",
+      "description": "Answers to common questions about hiring a maid in Malaysia through Kiarich: what the package includes, upfront payments, SOCSO, rest days, replacement, runaway cases and permit renewal."
+    },
+    "documents": {
+      "title": "Documents Required to Hire a Maid in Malaysia",
+      "description": "Checklist of employer documents for a maid application: photos and NRIC, marriage certificate, proof of income, utility bills, plus extra documents for child care, elderly care, pregnancy care and housekeeping."
+    },
+    "guides": {
+      "title": "Maid Hiring Guides for Malaysian Employers",
+      "description": "Practical guides from Kiarich Maid Agency: Indonesian vs Filipino maids, SOCSO contributions for maids, and what to do if a maid runs away."
+    }
+  },
+  "alt": {
+    "hero": "Kiarich Maid Agency — trusted maid agency in Muar, Johor",
+    "team": "Kiarich Maid Agency team in Muar, Johor",
+    "office": "Kiarich Maid Agency office in Muar, Johor",
+    "aboutBanner": "Kiarich Maid Agency team and office"
+  },
+  "packagesPage": {
+    "hero": "Packages & Warranty",
+    "heroSubtitle": "Clear prices, clear terms — know what you pay for before you start.",
+    "introTitle": "Maid Package Prices",
+    "intro": "Our packages cover the paperwork, approvals and travel needed to bring your maid to Malaysia. Prices below are per maid.",
+    "pricesTitle": "Package price",
+    "factsTitle": "Salary and requirements",
+    "includedTitle": "Included in the package",
+    "excludedTitle": "Not included",
+    "warrantyEyebrow": "After Your Maid Arrives",
+    "warrantyTitle": "Warranty and Replacement Terms",
+    "warrantyIntro": "Warranty coverage starts from the day the maid arrives in Malaysia.",
+    "situation": "Situation",
+    "terms": "What applies",
+    "note": "Warranty terms follow the agreement signed with Kiarich. Prices and government fees may change — please confirm the current figures with our consultants.",
+    "ctaDocs": "See Required Documents",
+    "ctaFaq": "Read the FAQ",
+    "enquire": "Enquire on WhatsApp"
+  },
+  "teaser": {
+    "eyebrow": "Packages & Warranty",
+    "title": "Clear Prices, With Warranty Included",
+    "subtitle": "Every package covers document submission, first-year levy, FOMEMA, visa, insurance and air ticket.",
+    "from": "From",
+    "salary": "Basic salary",
+    "cta": "View Packages & Warranty",
+    "faq": "Read the FAQ"
+  },
+  "faqPage": {
+    "hero": "Frequently Asked Questions",
+    "heroSubtitle": "Straight answers on costs, warranty, SOCSO and day-to-day arrangements.",
+    "more": "Still have a question?",
+    "moreBody": "Message our consultants on WhatsApp and we will answer it directly.",
+    "homeTitle": "Common Questions",
+    "homeEyebrow": "FAQ",
+    "all": "View All Questions"
+  },
+  "documentsPage": {
+    "hero": "Required Documents",
+    "heroSubtitle": "Prepare these before you apply and the approval goes more smoothly.",
+    "generalEyebrow": "For Every Application",
+    "generalTitle": "Documents From the Employer",
+    "purposeEyebrow": "By Purpose of Hiring",
+    "purposeTitle": "Additional Documents",
+    "note": "All documents must be colour copies.",
+    "help": "Not sure which documents apply to you? Send us a message and our consultants will check your list with you."
+  },
+  "guidesPage": {
+    "hero": "Maid Hiring Guides",
+    "heroSubtitle": "Practical answers for employers, written by the Kiarich team.",
+    "read": "Read the guide",
+    "back": "All guides",
+    "related": "More guides",
+    "useful": "Useful pages"
+  },
+  "areaPage": {
+    "eyebrow": "Service Area",
+    "officeTitle": "Our Office",
+    "officeCta": "Get Directions & Contact"
+  },
+  "extraServices": {
+    "eyebrow": "Beyond Placement",
+    "title": "Additional Services & Support",
+    "subtitle": "Help with the paperwork and the practical matters that come after your maid arrives.",
+    "items": [
+      {
+        "title": "Work Permit Renewal",
+        "body": "Renew the permit yourself, or let Kiarich handle the second-year renewal for you."
+      },
+      {
+        "title": "FOMEMA Medical Examination",
+        "body": "The FOMEMA examination is arranged as part of your package, with a one-to-one replacement if the maid is found unfit."
+      },
+      {
+        "title": "Levy, Visa & Insurance",
+        "body": "First-year levy, maid visa and insurance are handled within the package, including submissions to JTK, Immigration and the Embassy."
+      },
+      {
+        "title": "Counselling & Retraining",
+        "body": "Free counselling when problems arise, and 7 days of retraining before a replacement is considered."
+      },
+      {
+        "title": "Replacement Within Warranty",
+        "body": "If the match does not work out, a replacement can be arranged within the warranty period under the agreed terms."
+      },
+      {
+        "title": "Check Out Memo",
+        "body": "We arrange the Check Out Memo at the end of a contract — RM50 when you apply for your next maid through Kiarich."
+      },
+      {
+        "title": "SOCSO & Salary Guidance",
+        "body": "Guidance on monthly SOCSO payments and on opening a bank account for your maid’s salary."
+      },
+      {
+        "title": "Pregnancy Care Applications",
+        "body": "Applications for a maid to help during pregnancy, alongside child care, elderly care and housekeeping."
+      }
+    ]
+  },
+  "videos": {
+    "eyebrow": "Watch",
+    "title": "Videos From Kiarich",
+    "subtitle": "Customer stories and answers to common questions, from our YouTube channel.",
+    "play": "Play video",
+    "channel": "Visit Our YouTube Channel",
+    "items": [
+      "A first-time employer shares the experience",
+      "A maid is part of the family",
+      "Guarantee vs warranty: what is the difference?",
+      "How we train maids before they start"
+    ]
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "body": "The page you are looking for may have moved. These links will take you to the right place.",
+    "home": "Back to Home",
+    "zhHome": "中文首页"
   }
 }

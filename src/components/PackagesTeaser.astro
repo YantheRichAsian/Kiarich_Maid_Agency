@@ -1,0 +1,35 @@
+---
+import { useI18n } from '../i18n';
+import { packages } from '../data/packages';
+const { t, l, lang } = useI18n(Astro.url);
+const plans = packages[lang];
+---
+
+<section class="section-pad bg-white">
+  <div class="container-page">
+    <div class="mx-auto max-w-2xl text-center" data-reveal="fade-up">
+      <p class="eyebrow justify-center">{t('teaser.eyebrow')}</p>
+      <h2 class="mt-3 text-3xl font-semibold sm:text-4xl">{t('teaser.title')}</h2>
+      <p class="mt-4 text-base text-charcoal-soft">{t('teaser.subtitle')}</p>
+    </div>
+
+    <div class="mx-auto mt-14 grid max-w-4xl gap-8 sm:grid-cols-2" data-reveal-stagger>
+      {plans.map((plan) => (
+        <a href={l(`/packages#${plan.id}`)} class="group block rounded-xl2 bg-warm-50 p-8 shadow-card transition hover:-translate-y-1 hover:shadow-soft">
+          <h3 class="text-lg font-semibold">{plan.name}</h3>
+          <p class="mt-4 text-xs font-medium uppercase tracking-wide text-charcoal-soft">{t('teaser.from')}</p>
+          <p class="font-display text-3xl font-semibold text-brand-red sm:text-4xl">{plan.priceFrom}</p>
+          <ul class="mt-5 space-y-2 text-sm text-charcoal-soft">
+            <li>{plan.warranty}</li>
+            <li>{t('teaser.salary')}: {plan.facts[0].value}</li>
+          </ul>
+        </a>
+      ))}
+    </div>
+
+    <div class="mt-12 flex flex-wrap justify-center gap-4">
+      <a href={l('/packages')} class="btn-primary">{t('teaser.cta')}</a>
+      <a href={l('/faq')} class="btn-outline">{t('teaser.faq')}</a>
+    </div>
+  </div>
+</section>

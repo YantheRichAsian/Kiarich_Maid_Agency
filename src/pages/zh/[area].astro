@@ -1,0 +1,10 @@
+---
+import Page from '../[area].astro';
+import { areaSlugs } from '../../data/areas';
+
+export function getStaticPaths() {
+  return areaSlugs.map((area) => ({ params: { area } }));
+}
+---
+
+<Page />

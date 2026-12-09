@@ -1,0 +1,26 @@
+---
+interface Props {
+  head: string[];
+  rows: string[][];
+}
+const { head, rows } = Astro.props;
+---
+
+<div class="overflow-x-auto">
+  <table class="w-full min-w-[28rem] text-left text-sm">
+    <thead>
+      <tr>
+        {head.map((h) => <th class="border-b border-line py-3 pr-4 font-semibold text-charcoal">{h}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((row) => (
+        <tr>
+          {row.map((cell, i) => (
+            <td class:list={['border-b border-line/70 py-3 pr-4 align-top leading-relaxed', i === 0 ? 'font-medium text-charcoal' : 'text-charcoal-soft']}>{cell}</td>
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

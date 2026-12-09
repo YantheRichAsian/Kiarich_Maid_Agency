@@ -1,4 +1,6 @@
 ---
+import { useI18n } from '../i18n';
+const { t, l } = useI18n(Astro.url);
 interface Props { compact?: boolean }
 const { compact = false } = Astro.props;
 ---
@@ -6,9 +8,9 @@ const { compact = false } = Astro.props;
 <section class:list={["section-pad", compact ? "bg-warm-50" : "bg-white"]}>
   <div class="container-page">
     <div class="mx-auto max-w-2xl text-center" data-reveal="fade-up">
-      <p data-i18n="reviews.eyebrow" class="eyebrow justify-center"></p>
-      <h2 data-i18n="reviews.title" class="mt-3 text-3xl font-semibold sm:text-4xl"></h2>
-      <p data-i18n="reviews.subtitle" class="mt-4 text-base text-charcoal-soft"></p>
+      <p class="eyebrow justify-center">{t('reviews.eyebrow')}</p>
+      <h2 class="mt-3 text-3xl font-semibold sm:text-4xl">{t('reviews.title')}</h2>
+      <p class="mt-4 text-base text-charcoal-soft">{t('reviews.subtitle')}</p>
     </div>
 
     <div class="mt-14 overflow-hidden rounded-xl2 bg-warm-50 p-4 shadow-card sm:p-6" data-reveal="fade-up">

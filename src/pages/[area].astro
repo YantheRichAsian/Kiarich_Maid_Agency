@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import ServicesSection from '../components/ServicesSection.astro';
+import PackagesTeaser from '../components/PackagesTeaser.astro';
+import ProcessSteps from '../components/ProcessSteps.astro';
+import FaqList from '../components/FaqList.astro';
+import CTABanner from '../components/CTABanner.astro';
+import { SITE } from '../lib/site';
+import { areas, areaSlugs } from '../data/areas';
+import { faq } from '../data/faq';
+import { useI18n } from '../i18n';
+
+export function getStaticPaths() {
+  return areaSlugs.map((area) => ({ params: { area } }));
+}
+
+const { t, l, lang } = useI18n(Astro.url);
+const area = areas[lang].find((a) => a.slug === Astro.params.area)!;
+const otherAreas = areas[lang].filter((a) => a.slug !== area.slug);
+// A short selection of the most-asked questions; the full list is on /faq/.
+const groups = faq[lang];
+const topQuestions = [groups[0].items[1], groups[0].items[3], groups[2].items[0], groups[1].items[1]];
+---
+
+<BaseLayout title={area.metaTitle} description={area.metaDescription}>
+  <PageHero title={area.title} subtitle={area.subtitle} />
+
+  <section class="section-pad bg-warm-50">
+    <div class="container-page grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+      <div data-reveal="slide-left">
+        <p class="eyebrow">{t('areaPage.eyebrow')} · {area.name}</p>
+        <h2 class="mt-3 text-2xl font-semibold sm:text-3xl">{area.heading}</h2>
+        {area.body.map((p) => <p class="mt-5 text-base text-charcoal-soft leading-relaxed">{p}</p>)}
+        <div class="mt-8 flex flex-wrap gap-3 text-sm">
+          <span class="font-semibold text-charcoal">{t('footer.areas')}:</span>
+          {otherAreas.map((a) => <a href={l(`/${a.slug}`)} class="font-semibold text-brand-red hover:text-brand-maroon">{a.name}</a>)}
+        </div>
+      </div>
+      <div class="card-soft self-start p-8" data-reveal="slide-right" data-reveal-delay="120">
+        <h3 class="text-base font-bold uppercase tracking-wide text-brand-red sm:text-lg">{t('areaPage.officeTitle')}</h3>
+        <p class="mt-3 text-base font-medium leading-relaxed text-charcoal">
+          {SITE.legalName}<br />
+          {SITE.addressLine1}<br />
+          {SITE.addressLine2}<br />
+          {SITE.addressLine3}
+        </p>
+        <p class="mt-3 text-base font-semibold text-charcoal">
+          <a href={SITE.phoneHref} class="transition-colors hover:text-brand-red">{SITE.phoneDisplay}</a>
+        </p>
+        <a href={l('/contact')} class="btn-primary mt-6 inline-flex">{t('areaPage.officeCta')}</a>
+      </div>
+    </div>
+  </section>
+
+  <ServicesSection />
+  <PackagesTeaser />
+  <ProcessSteps />
+
+  <section class="section-pad bg-white">
+    <div class="container-page max-w-3xl">
+      <div class="text-center" data-reveal="fade-up">
+        <p class="eyebrow justify-center">{t('faqPage.homeEyebrow')}</p>
+        <h2 class="mt-3 text-3xl font-semibold sm:text-4xl">{t('faqPage.homeTitle')}</h2>
+      </div>
+      <div class="mt-12 [&_details]:bg-warm-50">
+        <FaqList items={topQuestions} />
+      </div>
+      <div class="mt-10 text-center">
+        <a href={l('/faq')} class="btn-outline">{t('faqPage.all')}</a>
+      </div>
+    </div>
+  </section>
+
+  <CTABanner />
+</BaseLayout>

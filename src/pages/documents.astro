@@ -1,0 +1,64 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import CTABanner from '../components/CTABanner.astro';
+import BulletList from '../components/BulletList.astro';
+import { documents } from '../data/documents';
+import { useI18n } from '../i18n';
+const { t, l, lang } = useI18n(Astro.url);
+const docs = documents[lang];
+---
+
+<BaseLayout page="documents">
+  <PageHero titleKey="documentsPage.hero" subtitleKey="documentsPage.heroSubtitle" />
+
+  <section class="section-pad bg-warm-50">
+    <div class="container-page">
+      <div class="max-w-2xl" data-reveal="fade-up">
+        <p class="eyebrow">{t('documentsPage.generalEyebrow')}</p>
+        <h2 class="mt-3 text-3xl font-semibold sm:text-4xl">{t('documentsPage.generalTitle')}</h2>
+        <p class="mt-4 text-base font-semibold text-brand-red">{t('documentsPage.note')}</p>
+      </div>
+      <div class="mt-12 grid gap-6 lg:grid-cols-3" data-reveal-stagger>
+        {docs.general.map((group) => (
+          <div class="rounded-xl2 bg-white p-8 shadow-card">
+            <h3 class="text-lg font-semibold">{group.title}</h3>
+            {group.intro && <p class="mt-2 text-sm text-charcoal-soft">{group.intro}</p>}
+            <div class="mt-4"><BulletList items={group.items} /></div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad bg-white">
+    <div class="container-page">
+      <div class="max-w-2xl" data-reveal="fade-up">
+        <p class="eyebrow">{t('documentsPage.purposeEyebrow')}</p>
+        <h2 class="mt-3 text-3xl font-semibold sm:text-4xl">{t('documentsPage.purposeTitle')}</h2>
+      </div>
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4" data-reveal-stagger>
+        {docs.purposes.map((group) => (
+          <div class="rounded-xl2 bg-warm-50 p-6 shadow-card">
+            <h3 class="text-base font-semibold">{group.title}</h3>
+            {group.intro && <p class="mt-2 text-sm text-charcoal-soft">{group.intro}</p>}
+            <div class="mt-4"><BulletList items={group.items} /></div>
+          </div>
+        ))}
+      </div>
+
+      <div class="mt-8 rounded-xl2 bg-warm-50 p-8 shadow-card" data-reveal="fade-up">
+        <h3 class="text-lg font-semibold">{docs.secondMaid.title}</h3>
+        <div class="mt-4"><BulletList items={docs.secondMaid.items} /></div>
+      </div>
+
+      <p class="mx-auto mt-10 max-w-2xl text-center text-sm text-charcoal-soft">{t('documentsPage.help')}</p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href={l('/packages')} class="btn-outline">{t('nav.packages')}</a>
+        <a href={l('/hiring-process')} class="btn-outline">{t('nav.process')}</a>
+      </div>
+    </div>
+  </section>
+
+  <CTABanner />
+</BaseLayout>

@@ -1,0 +1,39 @@
+---
+import type { FaqItem } from '../data/faq';
+import DataTable from './DataTable.astro';
+import BulletList from './BulletList.astro';
+interface Props {
+  items: FaqItem[];
+}
+const { items } = Astro.props;
+---
+
+<div class="grid gap-4" data-reveal-stagger>
+  {items.map((item) => (
+    <details class="group rounded-xl2 bg-white shadow-card">
+      <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-6 text-base font-semibold [&::-webkit-details-marker]:hidden">
+        <span>{item.q}</span>
+        <span class="shrink-0 text-2xl font-normal leading-none text-brand-red transition-transform duration-300 group-open:rotate-45" aria-hidden="true">+</span>
+      </summary>
+      <div class="grid gap-3 px-6 pb-6 text-sm text-charcoal-soft">
+        {item.a.map((p) => <p class="leading-relaxed">{p}</p>)}
+        {item.list && <BulletList items={item.list} />}
+        {item.after?.map((p) => <p class="leading-relaxed">{p}</p>)}
+        {item.tables?.map((table) => (
+          <div>
+            <p class="font-semibold text-charcoal">{table.caption}</p>
+            <DataTable head={table.head} rows={table.rows} />
+          </div>
+        ))}
+        {item.steps && (
+          <div>
+            <p class="font-semibold text-charcoal">{item.steps.title}</p>
+            <ol class="mt-2 grid list-decimal gap-1.5 pl-5">
+              {item.steps.items.map((step) => <li class="leading-relaxed">{step}</li>)}
+            </ol>
+          </div>
+        )}
+      </div>
+    </details>
+  ))}
+</div>

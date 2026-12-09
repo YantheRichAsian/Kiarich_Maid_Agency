@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTABanner from '../../components/CTABanner.astro';
+import BulletList from '../../components/BulletList.astro';
+import DataTable from '../../components/DataTable.astro';
+import { SITE } from '../../lib/site';
+import { guides, guideSlugs } from '../../data/guides';
+import { useI18n } from '../../i18n';
+
+export function getStaticPaths() {
+  return guideSlugs.map((slug) => ({ params: { slug } }));
+}
+
+const { t, l, lang } = useI18n(Astro.url);
+const guide = guides[lang].find((g) => g.slug === Astro.params.slug)!;
+const others = guides[lang].filter((g) => g.slug !== guide.slug);
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: guide.title,
+  description: guide.description,
+  inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+  author: { '@type': 'Organization', name: SITE.name },
+  publisher: { '@type': 'Organization', name: SITE.name },
+};
+---
+
+<BaseLayout title={guide.title} description={guide.description} jsonLd={[articleSchema]}>
+  <PageHero title={guide.title} subtitle={guide.description} />
+
+  <section class="section-pad bg-warm-50">
+    <div class="container-page">
+      <div class="mx-auto grid max-w-3xl gap-8">
+        {guide.sections.map((section) => (
+          <div class="rounded-xl2 bg-white p-8 shadow-card sm:p-10" data-reveal="fade-up">
+            <h2 class="text-2xl font-semibold">{section.heading}</h2>
+            <div class="mt-5 grid gap-4">
+              {section.table && <DataTable head={section.table.head} rows={section.table.rows} />}
+              {section.list && <BulletList items={section.list} />}
+              {section.paragraphs?.map((p) => <p class="text-base text-charcoal-soft leading-relaxed">{p}</p>)}
+            </div>
+          </div>
+        ))}
+
+        <div>
+          <h2 class="text-2xl font-semibold">{t('guidesPage.related')}</h2>
+          <ul class="mt-4 grid gap-2">
+            {others.map((g) => (
+              <li><a href={l(`/guides/${g.slug}`)} class="text-sm font-semibold text-brand-red hover:text-brand-maroon">{g.title}</a></li>
+            ))}
+          </ul>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href={l('/guides')} class="btn-outline">{t('guidesPage.back')}</a>
+            <a href={l('/packages')} class="btn-outline">{t('nav.packages')}</a>
+            <a href={l('/faq')} class="btn-outline">{t('nav.faq')}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTABanner />
+</BaseLayout>

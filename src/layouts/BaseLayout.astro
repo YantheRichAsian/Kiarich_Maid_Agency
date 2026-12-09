@@ -3,21 +3,82 @@ import '../styles/global.css';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
-import en from '../i18n/en.json';
-import zh from '../i18n/zh.json';
+import { SITE } from '../lib/site';
+import { useI18n, basePath, localizePath, htmlLang, supportedLangs } from '../i18n';
 
 interface Props {
-  title: string;
+  /** Key under `meta` in the i18n dictionaries, e.g. "home" or "about". */
+  page?: string;
+  /** Explicit overrides, used by data-driven pages. */
+  title?: string;
   description?: string;
+  /** Extra schema.org JSON-LD objects for this page. */
+  jsonLd?: Record<string, unknown>[];
+  /** Pages without a translation (e.g. 404) skip hreflang and the language redirect. */
+  translated?: boolean;
+  noindex?: boolean;
 }
 
-const { title, description = 'Agensi Pekerjaan Kiarich Sdn Bhd — Above 20 Years of Trust, Professionalism, and Excellence Maid Agency in Malaysia.' } = Astro.props;
-const i18nData = JSON.stringify({ en, zh });
+const { page, jsonLd = [], translated = true, noindex = false } = Astro.props;
+const { lang, t } = useI18n(Astro.url);
+const title = Astro.props.title ?? (page ? t(`meta.${page}.title`) : SITE.name);
+const description = Astro.props.description ?? (page ? t(`meta.${page}.description`) : t('meta.home.description'));
+
+const site = Astro.site ?? new URL('https://kiarich.com.my');
+const path = basePath(Astro.url.pathname);
+const abs = (p: string) => new URL(p, site).href;
+const canonical = abs(localizePath(path, lang));
+const alternates = translated
+  ? supportedLangs.map((code) => ({ hreflang: htmlLang[code], href: abs(localizePath(path, code)) }))
+  : [];
+const ogImage = abs('/images/home/hero/Hero-01.jpg');
+const fullTitle = page === 'home' ? `${SITE.name} | ${title}` : `${title} | ${SITE.name}`;
+
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'EmploymentAgency',
+  '@id': abs('/#organization'),
+  name: SITE.name,
+  legalName: SITE.legalName,
+  url: abs('/'),
+  logo: abs('/images/logos/logo.png'),
+  image: ogImage,
+  description: t('meta.home.description'),
+  foundingDate: SITE.foundingDate,
+  identifier: { '@type': 'PropertyValue', name: 'SSM Registration No.', value: SITE.registrationNo },
+  telephone: SITE.phoneIntl,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '27, Jalan Perniagaan, Pusat Perniagaan Kenanga',
+    addressLocality: 'Muar',
+    addressRegion: 'Johor',
+    postalCode: '84000',
+    addressCountry: 'MY',
+  },
+  areaServed: ['Muar', 'Batu Pahat', 'Johor', 'Melaka', 'Malaysia'],
+  sameAs: [SITE.social.facebook, SITE.social.instagram, SITE.social.tiktok, SITE.social.youtube],
+};
+const schemas = [organization, ...jsonLd];
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={htmlLang[lang]}>
   <head>
+    {translated && lang === 'en' && (
+      <script is:inline>
+        /* Returning Chinese-language visitors (and first-time visitors whose
+           browser is set to Chinese) are sent to the /zh/ version of the same
+           page, matching the site's previous automatic language behaviour. */
+        (function () {
+          try {
+            var stored = localStorage.getItem('kiarich-lang');
+            var nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+            var wantZh = stored === 'zh' || (stored !== 'en' && nav.indexOf('zh') === 0);
+            if (wantZh) location.replace('/zh' + location.pathname + location.search + location.hash);
+          } catch (e) {}
+        })();
+      </script>
+    )}
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18437333605"></script>
     <script is:inline>
@@ -30,18 +91,24 @@ const i18nData = JSON.stringify({ en, zh });
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="/images/logos/logo.png" />
-    <title>{title} | Kiarich Maid Agency</title>
+    <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+    {translated && <link rel="alternate" hreflang="x-default" href={abs(localizePath(path, 'en'))} />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content={lang === 'zh' ? 'zh_CN' : 'en_MY'} />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="application/json" id="i18n-data" set:html={i18nData} />
-    <script is:inline>
-      (function () {
-        var data = JSON.parse(document.getElementById('i18n-data').textContent);
-        window.__I18N__ = data;
-      })();
-    </script>
+    {schemas.map((schema) => <script type="application/ld+json" set:html={JSON.stringify(schema)} />)}
     <!-- Metricool website tracking -->
     <script is:inline>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"a8aaeca21d415ce2c130a1febac67002"})});</script>
   </head>

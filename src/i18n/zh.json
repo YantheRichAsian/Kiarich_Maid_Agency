@@ -6,7 +6,11 @@
     "process": "聘请流程",
     "reviews": "客户评价",
     "contact": "联系我们",
-    "cta": "WhatsApp 咨询"
+    "cta": "WhatsApp 咨询",
+    "packages": "配套与保障",
+    "faq": "常见问题",
+    "documents": "所需文件",
+    "guides": "指南"
   },
   "hero": {
     "eyebrow": "20多年信任与专业的见证",
@@ -19,7 +23,8 @@
     "years": "年经验",
     "maid": "位女佣成功配对",
     "family": "个服务家庭",
-    "corporate": "个企业客户"
+    "corporate": "个企业客户",
+    "warranty": "天保障期（最长）"
   },
   "aboutSnapshot": {
     "eyebrow": "关于 Kiarich",
@@ -72,13 +77,34 @@
     "subtitle": "从挑选到交接——我们让整个过程顺畅无压力。",
     "cta": "开始您的聘请之旅",
     "steps": [
-      { "title": "挑选女佣", "body": "我们会透过 WhatsApp 直接发送女佣资料给您，并提供面试视频，也可安排个人线上面试。" },
-      { "title": "确认聘请", "body": "支付订金以确认您心目中的女佣，正式启动聘请流程。" },
-      { "title": "工作邀约", "body": "确定工作细节并让候选人签署工作邀约（Job Offer），候选人须在其原居国完成强制体检。" },
-      { "title": "准备文件", "body": "根据我们提供的清单准备所需文件，确保完全符合政府规定。" },
-      { "title": "审批处理", "body": "我们负责将所有申请提交至劳工局（JTK）、移民局（IMM）及大使馆，办理批准与签证手续。整个流程大约需要2至3个月，视政府审批时间而定。" },
-      { "title": "女佣抵达", "body": "您将收到女佣的抵达时间安排、最终账单及交接详情。" },
-      { "title": "正式交接", "body": "完成入职介绍与体检确认后，我们将正式把女佣交接给您。" }
+      {
+        "title": "挑选女佣",
+        "body": "我们会透过 WhatsApp 直接发送女佣资料给您，并提供面试视频，也可安排个人线上面试。"
+      },
+      {
+        "title": "确认聘请",
+        "body": "支付订金以确认您心目中的女佣，正式启动聘请流程。"
+      },
+      {
+        "title": "工作邀约",
+        "body": "确定工作细节并让候选人签署工作邀约（Job Offer），候选人须在其原居国完成强制体检。"
+      },
+      {
+        "title": "准备文件",
+        "body": "根据我们提供的清单准备所需文件，确保完全符合政府规定。"
+      },
+      {
+        "title": "审批处理",
+        "body": "我们负责将所有申请提交至劳工局（JTK）、移民局（IMM）及大使馆，办理批准与签证手续。整个流程大约需要2至3个月，视政府审批时间而定。"
+      },
+      {
+        "title": "女佣抵达",
+        "body": "您将收到女佣的抵达时间安排、最终账单及交接详情。"
+      },
+      {
+        "title": "正式交接",
+        "body": "完成入职介绍与体检确认后，我们将正式把女佣交接给您。"
+      }
     ]
   },
   "reviews": {
@@ -105,7 +131,9 @@
     "contact": "联系方式",
     "follow": "关注我们",
     "rights": "版权所有。",
-    "terms": "使用本网站即表示您同意本网站的使用条款、隐私政策以及Cookie使用政策。"
+    "terms": "使用本网站即表示您同意本网站的使用条款、隐私政策以及Cookie使用政策。",
+    "registration": "公司注册号",
+    "areas": "服务地区"
   },
   "about": {
     "hero": "关于 Kiarich",
@@ -118,7 +146,15 @@
     "missionBody": "建立值得信赖的桥梁，精准配对优质的服务人才，为雇主与求职者共创和谐互利的未来。",
     "visionTitle": "愿景",
     "visionBody": "成为东南亚领先的服务人才平台，协助雇主与求职者共同迈向更美好的生活。",
-    "galleryTitle": "Kiarich 的日常"
+    "galleryTitle": "Kiarich 的日常",
+    "companyTitle": "公司资料",
+    "companyName": "注册名称",
+    "companyReg": "SSM 注册号",
+    "companyDate": "注册成立日期",
+    "companyDateValue": "2002 年 11 月 6 日",
+    "companyNature": "业务性质",
+    "companyNatureValue": "私人职业介绍所",
+    "companyAddress": "营业地址"
   },
   "servicesPage": {
     "hero": "我们的服务",
@@ -147,9 +183,184 @@
     "phoneTitle": "电话",
     "whatsappTitle": "WhatsApp",
     "socialTitle": "关注我们",
-    "serviceOptions": ["家务帮佣", "长者看护", "儿童看护", "特定服务"]
+    "serviceOptions": [
+      "家务帮佣",
+      "长者看护",
+      "儿童看护",
+      "特定服务"
+    ]
   },
   "lang": {
     "switch": "EN"
+  },
+  "meta": {
+    "home": {
+      "title": "麻坡柔佛女佣中介｜2002年成立，值得信赖",
+      "description": "Kiarich 女佣中介（Agensi Pekerjaan Kiarich Sdn Bhd）自2002年起协助马来西亚家庭聘请印尼与菲律宾女佣，提供家务、看护小孩与照顾老人服务。配套价格、保障条款清楚透明，麻坡办公室全程跟进。"
+    },
+    "about": {
+      "title": "关于我们｜2002年成立的麻坡女佣中介",
+      "description": "Agensi Pekerjaan Kiarich Sdn Bhd 于2002年注册成立，办公室位于柔佛麻坡。了解我们的故事、使命，以及为家庭配对合适女佣的团队。"
+    },
+    "services": {
+      "title": "女佣服务｜照顾老人、看护小孩与家务",
+      "description": "Kiarich 提供印尼与菲律宾女佣，涵盖照顾老人、看护小孩与家务，并协助准证更新、FOMEMA 体检、保险、辅导与更换女佣等后续服务。"
+    },
+    "process": {
+      "title": "马来西亚聘请女佣流程｜7大步骤",
+      "description": "通过 Kiarich 聘请女佣的流程：挑选与线上面试、付订金、工作邀请与体检、准备文件、劳工局/移民局/大使馆审批（约2–3个月）、女佣抵达与正式交接。"
+    },
+    "reviews": {
+      "title": "顾客评价与视频分享",
+      "description": "查看 Google 与 Facebook 上的真实评价，以及通过柔佛麻坡 Kiarich 女佣中介聘请女佣的家庭分享视频。"
+    },
+    "contact": {
+      "title": "联系我们｜麻坡办公室、电话与 WhatsApp",
+      "description": "联系 Kiarich 女佣中介：27, Jalan Perniagaan, Pusat Perniagaan Kenanga, 84000 Muar, Johor。电话 06-954 2058 / 012-666 2058，或通过 WhatsApp 联系我们。"
+    },
+    "notFound": {
+      "title": "找不到页面",
+      "description": "找不到您要查看的页面。"
+    },
+    "packages": {
+      "title": "女佣配套价格与保障｜印尼与菲律宾女佣",
+      "description": "Kiarich 女佣配套价格：印尼女佣 RM12,888 起，保障 6 个月；菲律宾女佣 RM14,888，保障 3 个月。了解配套包含项目、每月薪水与更换条款。"
+    },
+    "faq": {
+      "title": "聘请女佣常见问题｜费用、保障、SOCSO 与准证",
+      "description": "通过 Kiarich 在马来西亚聘请女佣的常见问题解答：配套包含项目、前期付款、SOCSO、休息日、更换女佣、女佣逃跑与准证更新。"
+    },
+    "documents": {
+      "title": "马来西亚聘请女佣所需文件清单",
+      "description": "申请女佣所需的雇主文件清单：照片与身份证、结婚证书、收入证明、水电费单，以及看护小孩、照顾老人、孕期照顾与家务申请的额外文件。"
+    },
+    "guides": {
+      "title": "聘请女佣指南",
+      "description": "Kiarich 女佣中介整理的实用指南：印尼与菲律宾女佣比较、女佣 SOCSO 缴纳金，以及女佣逃跑时的处理方法。"
+    }
+  },
+  "alt": {
+    "hero": "Kiarich 女佣中介 — 柔佛麻坡值得信赖的女佣中介",
+    "team": "Kiarich 女佣中介团队（柔佛麻坡）",
+    "office": "Kiarich 女佣中介麻坡办公室",
+    "aboutBanner": "Kiarich 女佣中介团队与办公室"
+  },
+  "packagesPage": {
+    "hero": "配套与保障",
+    "heroSubtitle": "价格清楚、条款清楚 — 开始之前就知道每一笔费用。",
+    "introTitle": "女佣配套价格",
+    "intro": "我们的配套涵盖女佣来马所需的文件、审批与交通安排。以下价格以每位女佣计算。",
+    "pricesTitle": "配套价格",
+    "factsTitle": "薪水与申请条件",
+    "includedTitle": "配套包含",
+    "excludedTitle": "不包含",
+    "warrantyEyebrow": "女佣抵达之后",
+    "warrantyTitle": "保障与更换条款",
+    "warrantyIntro": "保障期从女佣抵达马来西亚当天开始计算。",
+    "situation": "情况",
+    "terms": "处理方式",
+    "note": "保障条款以与 Kiarich 签署的合约为准。价格与政府收费可能调整，请向我们的顾问确认最新数额。",
+    "ctaDocs": "查看所需文件",
+    "ctaFaq": "查看常见问题",
+    "enquire": "WhatsApp 咨询"
+  },
+  "teaser": {
+    "eyebrow": "配套与保障",
+    "title": "价格透明，附带保障",
+    "subtitle": "每个配套都包含文件呈交、第一年人头税、FOMEMA 体检、签证、保险与机票。",
+    "from": "起价",
+    "salary": "基本薪水",
+    "cta": "查看配套与保障",
+    "faq": "查看常见问题"
+  },
+  "faqPage": {
+    "hero": "常见问题",
+    "heroSubtitle": "关于费用、保障、SOCSO 与日常安排的直接解答。",
+    "more": "还有其他问题？",
+    "moreBody": "通过 WhatsApp 联系我们的顾问，我们会直接为您解答。",
+    "homeTitle": "常见问题",
+    "homeEyebrow": "常见问题",
+    "all": "查看全部问题"
+  },
+  "documentsPage": {
+    "hero": "所需文件",
+    "heroSubtitle": "申请前先准备好这些文件，审批会更顺利。",
+    "generalEyebrow": "每份申请都需要",
+    "generalTitle": "雇主需准备的文件",
+    "purposeEyebrow": "依聘请用途",
+    "purposeTitle": "额外文件",
+    "note": "所有文件都必须是彩色副本。",
+    "help": "不确定需要哪些文件？欢迎联系我们，顾问会陪您逐项核对。"
+  },
+  "guidesPage": {
+    "hero": "聘请女佣指南",
+    "heroSubtitle": "由 Kiarich 团队整理，给雇主的实用解答。",
+    "read": "阅读指南",
+    "back": "全部指南",
+    "related": "更多指南",
+    "useful": "相关页面"
+  },
+  "areaPage": {
+    "eyebrow": "服务地区",
+    "officeTitle": "我们的办公室",
+    "officeCta": "查看地址与联系方式"
+  },
+  "extraServices": {
+    "eyebrow": "不只是配对",
+    "title": "其他服务与后续支援",
+    "subtitle": "女佣抵达之后的文件与实际事务，我们同样协助处理。",
+    "items": [
+      {
+        "title": "工作准证更新",
+        "body": "雇主可自行办理，也可交由 Kiarich 代办第二年准证更新。"
+      },
+      {
+        "title": "FOMEMA 体检",
+        "body": "FOMEMA 体检已包含在配套内；若女佣体检不合格，可一对一更换。"
+      },
+      {
+        "title": "人头税、签证与保险",
+        "body": "第一年人头税、女佣签证与保险都在配套内办理，包括向劳工局、移民局与大使馆呈交申请。"
+      },
+      {
+        "title": "辅导与重新培训",
+        "body": "出现问题时提供免费辅导，并在考虑更换之前安排 7 天重新培训。"
+      },
+      {
+        "title": "保障期内更换女佣",
+        "body": "若配对不合适，可在保障期内按合约条款安排更换。"
+      },
+      {
+        "title": "Check Out Memo",
+        "body": "合约结束时协助办理 Check Out Memo — 若通过 Kiarich 申请下一位女佣，收费 RM50。"
+      },
+      {
+        "title": "SOCSO 与薪水指导",
+        "body": "指导每月 SOCSO 缴付，以及为女佣开设银行户口发放薪水。"
+      },
+      {
+        "title": "孕期照顾申请",
+        "body": "除了看护小孩、照顾老人与家务，也可申请女佣协助孕期照顾。"
+      }
+    ]
+  },
+  "videos": {
+    "eyebrow": "观看视频",
+    "title": "Kiarich 视频分享",
+    "subtitle": "顾客分享与常见问题解答，来自我们的 YouTube 频道。",
+    "play": "播放视频",
+    "channel": "前往我们的 YouTube 频道",
+    "items": [
+      "第一次请女佣的雇主分享",
+      "女佣也是家庭的一部分",
+      "Guarantee 与 Warranty 差在哪？",
+      "女佣上岗前的专业培训"
+    ]
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "body": "The page you are looking for may have moved. These links will take you to the right place.",
+    "home": "Back to Home",
+    "zhHome": "中文首页"
   }
 }

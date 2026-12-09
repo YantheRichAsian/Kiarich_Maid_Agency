@@ -1,0 +1,58 @@
+---
+import { SITE } from '../lib/site';
+import { useI18n } from '../i18n';
+const { t, tr } = useI18n(Astro.url);
+const titles = tr<string[]>('videos.items');
+// Videos published on the Kiarich Maid Agency YouTube channel.
+const ids = ['aAZNyNRVDEI', 'eED-ZVfYUWE', 'fFkUyzBqWHI', 'l6CVzSS5iVM'];
+---
+
+<section class="section-pad bg-white">
+  <div class="container-page">
+    <div class="mx-auto max-w-2xl text-center" data-reveal="fade-up">
+      <p class="eyebrow justify-center">{t('videos.eyebrow')}</p>
+      <h2 class="mt-3 text-3xl font-semibold sm:text-4xl">{t('videos.title')}</h2>
+      <p class="mt-4 text-base text-charcoal-soft">{t('videos.subtitle')}</p>
+    </div>
+
+    <div class="mt-14 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-4" data-reveal-stagger>
+      {ids.map((id, i) => (
+        <div>
+          <!-- The YouTube player loads only after a click, so the page stays fast. -->
+          <button
+            type="button"
+            class="video-facade group relative block aspect-[9/16] w-full overflow-hidden rounded-xl2 bg-charcoal shadow-card"
+            data-video-id={id}
+            aria-label={`${t('videos.play')}: ${titles[i]}`}
+          >
+            <img src={`https://i.ytimg.com/vi/${id}/oar2.jpg`} alt={titles[i]} loading="lazy" decoding="async" class="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+            <span class="absolute inset-0 flex items-center justify-center bg-charcoal/15">
+              <span class="flex h-14 w-14 items-center justify-center rounded-full bg-white/95 text-brand-red shadow-card">
+                <svg viewBox="0 0 24 24" class="ml-0.5 h-6 w-6 fill-current" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+              </span>
+            </span>
+          </button>
+          <p class="mt-3 text-sm font-semibold">{titles[i]}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="mt-12 text-center">
+      <a href={SITE.social.youtube} target="_blank" rel="noopener" class="btn-outline">{t('videos.channel')}</a>
+    </div>
+  </div>
+</section>
+
+<script is:inline>
+  document.querySelectorAll('.video-facade').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + btn.getAttribute('data-video-id') + '?autoplay=1&rel=0&playsinline=1';
+      frame.title = btn.getAttribute('aria-label') || 'Video';
+      frame.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+      frame.allowFullscreen = true;
+      frame.className = 'aspect-[9/16] w-full rounded-xl2 border-0 shadow-card';
+      btn.replaceWith(frame);
+    });
+  });
+</script>

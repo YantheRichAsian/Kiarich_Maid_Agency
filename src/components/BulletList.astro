@@ -1,0 +1,16 @@
+---
+interface Props {
+  items: string[];
+  muted?: boolean;
+}
+const { items, muted = false } = Astro.props;
+---
+
+<ul class="grid gap-2.5 text-sm text-charcoal-soft">
+  {items.map((item) => (
+    <li class="flex gap-3 leading-relaxed">
+      <span class:list={['mt-2 h-1.5 w-1.5 shrink-0 rounded-full', muted ? 'bg-charcoal/30' : 'bg-brand-red']}></span>
+      <span>{item}</span>
+    </li>
+  ))}
+</ul>

@@ -1,5 +1,7 @@
 ---
 import { whatsappLink } from '../lib/site';
+import { useI18n } from '../i18n';
+const { t, l } = useI18n(Astro.url);
 
 const slides = [
   { src: '/images/home/hero/Hero-01.jpg', pos: 'center 35%', posMobile: 'center 30%' },
@@ -21,7 +23,7 @@ const slides = [
       >
         <img
           src={slide.src}
-          alt=""
+          alt={t('alt.hero')}
           class="hero-carousel__img hero-carousel__img--desktop h-full w-full object-cover"
           loading={i === 0 ? 'eager' : 'lazy'}
           fetchpriority={i === 0 ? 'high' : 'low'}
@@ -35,18 +37,17 @@ const slides = [
 
   <div class="container-page relative z-10 py-24 sm:py-28 lg:py-36">
     <div class="max-w-lg" data-reveal="slide-left">
-      <p data-i18n="hero.eyebrow" class="eyebrow"></p>
-      <h1 data-i18n="hero.title" class="mt-5 max-w-full text-3xl font-semibold leading-[1.2] sm:text-4xl lg:text-[2.65rem]"></h1>
-      <p data-i18n="hero.subtitle" class="mt-6 max-w-md text-base text-charcoal-soft sm:text-lg"></p>
+      <p class="eyebrow">{t('hero.eyebrow')}</p>
+      <h1 class="mt-5 max-w-full text-3xl font-semibold leading-[1.2] sm:text-4xl lg:text-[2.65rem]">{t('hero.title')}</h1>
+      <p class="mt-6 max-w-md text-base text-charcoal-soft sm:text-lg">{t('hero.subtitle')}</p>
       <div class="mt-9 flex flex-wrap gap-4">
         <a
           href={whatsappLink('Hello! Can I get more info on this?')}
           target="_blank"
           rel="noopener"
-          data-i18n="hero.ctaPrimary"
           class="btn-primary"
-        ></a>
-        <a href="/services" data-i18n="hero.ctaSecondary" class="btn-outline"></a>
+        >{t('hero.ctaPrimary')}</a>
+        <a href={l('/services')} class="btn-outline">{t('hero.ctaSecondary')}</a>
       </div>
     </div>
   </div>
@@ -68,18 +69,17 @@ const slides = [
 <section class="hero-instance hero-mobile relative lg:hidden">
   <div class="hero-mobile__text container-page pt-10 pb-8 sm:pt-14 sm:pb-10">
     <div data-reveal="fade-up">
-      <p data-i18n="hero.eyebrow" class="eyebrow"></p>
-      <h1 data-i18n="hero.title" class="mt-4 text-3xl font-semibold leading-[1.25] sm:text-4xl"></h1>
-      <p data-i18n="hero.subtitle" class="mt-5 text-base text-charcoal-soft"></p>
+      <p class="eyebrow">{t('hero.eyebrow')}</p>
+      <h2 class="mt-4 text-3xl font-semibold leading-[1.25] sm:text-4xl">{t('hero.title')}</h2>
+      <p class="mt-5 text-base text-charcoal-soft">{t('hero.subtitle')}</p>
       <div class="mt-7 flex flex-wrap gap-3">
         <a
           href={whatsappLink('Hello! Can I get more info on this?')}
           target="_blank"
           rel="noopener"
-          data-i18n="hero.ctaPrimary"
           class="btn-primary"
-        ></a>
-        <a href="/services" data-i18n="hero.ctaSecondary" class="btn-outline"></a>
+        >{t('hero.ctaPrimary')}</a>
+        <a href={l('/services')} class="btn-outline">{t('hero.ctaSecondary')}</a>
       </div>
     </div>
   </div>
@@ -96,7 +96,7 @@ const slides = [
           >
             <img
               src={slide.src}
-              alt=""
+              alt={t('alt.hero')}
               class="hero-carousel__img h-full w-full object-cover"
               loading={i === 0 ? 'eager' : 'lazy'}
               fetchpriority={i === 0 ? 'high' : 'low'}

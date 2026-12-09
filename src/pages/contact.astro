@@ -2,46 +2,46 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import { SITE } from '../lib/site';
+import { useI18n } from '../i18n';
+const { t, tr } = useI18n(Astro.url);
+const serviceOptions = tr<string[]>('contactPage.serviceOptions');
 ---
 
-<BaseLayout title="Contact Us">
+<BaseLayout page="contact">
   <PageHero titleKey="contactPage.hero" subtitleKey="contactPage.heroSubtitle" />
 
   <section class="section-pad bg-warm-50">
     <div class="container-page grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
       <div class="card-soft p-8 sm:p-10" data-reveal="slide-left">
-        <h2 data-i18n="contactPage.formTitle" class="text-2xl font-semibold"></h2>
-        <p data-i18n="contactPage.formIntro" class="mt-2 text-sm text-charcoal-soft"></p>
+        <h2 class="text-2xl font-semibold">{t('contactPage.formTitle')}</h2>
+        <p class="mt-2 text-sm text-charcoal-soft">{t('contactPage.formIntro')}</p>
 
         <form id="kiarich-enquiry-form" class="mt-8 grid gap-5" name="kiarich-enquiry" data-whatsapp-conversion>
           <div class="grid gap-5 sm:grid-cols-2">
             <div>
-              <label data-i18n="contactPage.nameLabel" class="mb-1.5 block text-sm font-medium"></label>
+              <label class="mb-1.5 block text-sm font-medium">{t('contactPage.nameLabel')}</label>
               <input type="text" name="name" id="enquiry-name" required class="w-full rounded-lg border border-line bg-white px-4 py-3 text-sm focus:border-brand-red focus:outline-none" />
             </div>
             <div>
-              <label data-i18n="contactPage.phoneLabel" class="mb-1.5 block text-sm font-medium"></label>
+              <label class="mb-1.5 block text-sm font-medium">{t('contactPage.phoneLabel')}</label>
               <input type="tel" name="phone" id="enquiry-phone" required class="w-full rounded-lg border border-line bg-white px-4 py-3 text-sm focus:border-brand-red focus:outline-none" />
             </div>
           </div>
           <div>
-            <label data-i18n="contactPage.emailLabel" class="mb-1.5 block text-sm font-medium"></label>
+            <label class="mb-1.5 block text-sm font-medium">{t('contactPage.emailLabel')}</label>
             <input type="email" name="email" id="enquiry-email" class="w-full rounded-lg border border-line bg-white px-4 py-3 text-sm focus:border-brand-red focus:outline-none" />
           </div>
           <div>
-            <label data-i18n="contactPage.serviceLabel" class="mb-1.5 block text-sm font-medium"></label>
-            <select name="service" id="enquiry-service" required data-i18n-options="contactPage.serviceOptions" class="w-full rounded-lg border border-line bg-white px-4 py-3 text-sm focus:border-brand-red focus:outline-none">
-              <option data-idx="0">Household</option>
-              <option data-idx="1">Elderly Care</option>
-              <option data-idx="2">Children Care</option>
-              <option data-idx="3">Specific Services</option>
+            <label class="mb-1.5 block text-sm font-medium">{t('contactPage.serviceLabel')}</label>
+            <select name="service" id="enquiry-service" required class="w-full rounded-lg border border-line bg-white px-4 py-3 text-sm focus:border-brand-red focus:outline-none">
+              {serviceOptions.map((opt) => <option>{opt}</option>)}
             </select>
           </div>
           <div>
-            <label data-i18n="contactPage.messageLabel" class="mb-1.5 block text-sm font-medium"></label>
+            <label class="mb-1.5 block text-sm font-medium">{t('contactPage.messageLabel')}</label>
             <textarea name="message" id="enquiry-message" rows="4" class="w-full rounded-lg border border-line bg-white px-4 py-3 text-sm focus:border-brand-red focus:outline-none"></textarea>
           </div>
-          <button type="submit" data-i18n="contactPage.submit" class="btn-primary mt-2"></button>
+          <button type="submit" class="btn-primary mt-2">{t('contactPage.submit')}</button>
         </form>
 
         <script define:vars={{ WHATSAPP_NUMBER: SITE.whatsappNumber }}>
@@ -90,7 +90,7 @@ import { SITE } from '../lib/site';
 
       <div class="flex flex-col gap-6" data-reveal="slide-right" data-reveal-delay="120">
         <div class="card-soft p-8">
-          <h3 data-i18n="contactPage.addressTitle" class="text-base font-bold uppercase tracking-wide text-brand-red sm:text-lg"></h3>
+          <h3 class="text-base font-bold uppercase tracking-wide text-brand-red sm:text-lg">{t('contactPage.addressTitle')}</h3>
           <p class="mt-3 text-base font-medium leading-relaxed text-charcoal">
             {SITE.legalName}<br />
             {SITE.addressLine1}<br />
@@ -99,13 +99,13 @@ import { SITE } from '../lib/site';
           </p>
         </div>
         <div class="card-soft p-8">
-          <h3 data-i18n="contactPage.phoneTitle" class="text-base font-bold uppercase tracking-wide text-brand-red sm:text-lg"></h3>
+          <h3 class="text-base font-bold uppercase tracking-wide text-brand-red sm:text-lg">{t('contactPage.phoneTitle')}</h3>
           <p class="mt-3 text-lg font-semibold text-charcoal">
             <a href={SITE.phoneHref} class="break-words transition-colors hover:text-brand-red">{SITE.phoneDisplay}</a>
           </p>
         </div>
         <div class="card-soft p-8">
-          <h3 data-i18n="contactPage.whatsappTitle" class="text-base font-bold uppercase tracking-wide text-brand-red sm:text-lg"></h3>
+          <h3 class="text-base font-bold uppercase tracking-wide text-brand-red sm:text-lg">{t('contactPage.whatsappTitle')}</h3>
           <p class="mt-3">
             <a
               href={SITE.whatsappHref}
