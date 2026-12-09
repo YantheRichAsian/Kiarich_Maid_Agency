@@ -45,7 +45,10 @@ const organization = {
   image: ogImage,
   description: t('meta.home.description'),
   foundingDate: SITE.foundingDate,
-  identifier: { '@type': 'PropertyValue', name: 'SSM Registration No.', value: SITE.registrationNo },
+  identifier: [
+    { '@type': 'PropertyValue', name: 'SSM Registration No.', value: SITE.registrationNo },
+    { '@type': 'PropertyValue', name: 'JTK Private Employment Agency Licence No.', value: SITE.licenceNo },
+  ],
   telephone: SITE.phoneIntl,
   address: {
     '@type': 'PostalAddress',

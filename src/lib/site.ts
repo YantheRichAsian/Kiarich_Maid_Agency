@@ -3,6 +3,8 @@ export const SITE = {
   legalName: 'Agensi Pekerjaan Kiarich Sdn Bhd',
   /** Companies Commission of Malaysia (SSM) registration, per the SSM company profile. */
   registrationNo: '200201030243 (597906-D)',
+  /** Private employment agency licence (Licence B) issued by JTK Semenanjung Malaysia under the Private Employment Agencies Act 1981. */
+  licenceNo: 'JTKSM 202',
   foundingDate: '2002-11-06',
   phoneDisplay: '06-954 2058 / 012-666 2058',
   phoneIntl: '+60 6-954 2058',

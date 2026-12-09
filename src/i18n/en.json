@@ -133,6 +133,7 @@
     "rights": "All rights reserved.",
     "terms": "Use of this website signifies your agreement to the Terms of Use, Privacy Policy, and use of cookies.",
     "registration": "Company Registration No.",
+    "licence": "JTK Licence No.",
     "areas": "Service areas"
   },
   "about": {
@@ -150,6 +151,8 @@
     "companyTitle": "Company Information",
     "companyName": "Registered name",
     "companyReg": "SSM registration no.",
+    "companyLicence": "JTK licence no.",
+    "companyLicenceValue": "Licence B, Private Employment Agencies Act 1981",
     "companyDate": "Incorporated",
     "companyDateValue": "6 November 2002",
     "companyNature": "Nature of business",

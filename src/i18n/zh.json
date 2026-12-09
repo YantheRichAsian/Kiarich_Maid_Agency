@@ -133,6 +133,7 @@
     "rights": "版权所有。",
     "terms": "使用本网站即表示您同意本网站的使用条款、隐私政策以及Cookie使用政策。",
     "registration": "公司注册号",
+    "licence": "JTK 执照号",
     "areas": "服务地区"
   },
   "about": {
@@ -150,6 +151,8 @@
     "companyTitle": "公司资料",
     "companyName": "注册名称",
     "companyReg": "SSM 注册号",
+    "companyLicence": "JTK 执照号",
+    "companyLicenceValue": "B 类执照，1981 年私营职业介绍所法令",
     "companyDate": "注册成立日期",
     "companyDateValue": "2002 年 11 月 6 日",
     "companyNature": "业务性质",
