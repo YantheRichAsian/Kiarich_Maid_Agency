@@ -10,7 +10,8 @@
     "packages": "Packages & Warranty",
     "faq": "FAQ",
     "documents": "Required Documents",
-    "guides": "Guides"
+    "guides": "Guides",
+    "news": "News & Updates"
   },
   "hero": {
     "eyebrow": "Above 20 Years of Trust & Professionalism",
@@ -240,6 +241,10 @@
     "guides": {
       "title": "Maid Hiring Guides for Malaysian Employers",
       "description": "Practical guides from Kiarich Maid Agency: Indonesian vs Filipino maids, SOCSO contributions for maids, and what to do if a maid runs away."
+    },
+    "news": {
+      "title": "Maid News & Policy Updates in Malaysia",
+      "description": "Weekly updates for Malaysian employers on foreign maid policy, levy, JTK and immigration rules, and what each change means for your household — from Kiarich Maid Agency."
     }
   },
   "alt": {
@@ -365,5 +370,15 @@
     "body": "The page you are looking for may have moved. These links will take you to the right place.",
     "home": "Back to Home",
     "zhHome": "中文首页"
+  },
+  "newsPage": {
+    "hero": "Maid News & Policy Updates",
+    "heroSubtitle": "What changed this week in Malaysia's foreign maid rules, and what it means for employers.",
+    "read": "Read the update",
+    "back": "All updates",
+    "related": "More updates",
+    "sources": "Sources",
+    "published": "Published",
+    "empty": "New updates are on the way."
   }
 }

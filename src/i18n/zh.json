@@ -10,7 +10,8 @@
     "packages": "配套与保障",
     "faq": "常见问题",
     "documents": "所需文件",
-    "guides": "指南"
+    "guides": "指南",
+    "news": "女佣资讯"
   },
   "hero": {
     "eyebrow": "20多年信任与专业的见证",
@@ -240,6 +241,10 @@
     "guides": {
       "title": "聘请女佣指南",
       "description": "Kiarich 女佣中介整理的实用指南：印尼与菲律宾女佣比较、女佣 SOCSO 缴纳金，以及女佣逃跑时的处理方法。"
+    },
+    "news": {
+      "title": "马来西亚女佣资讯与政策更新",
+      "description": "Kiarich 女佣中介每周整理马来西亚外籍女佣政策、准证费、JTK 与移民局条例的最新变化，并说明对雇主的影响。"
     }
   },
   "alt": {
@@ -365,5 +370,15 @@
     "body": "The page you are looking for may have moved. These links will take you to the right place.",
     "home": "Back to Home",
     "zhHome": "中文首页"
+  },
+  "newsPage": {
+    "hero": "女佣资讯与政策更新",
+    "heroSubtitle": "马来西亚外籍女佣条例的最新变化，以及对雇主的影响。",
+    "read": "阅读全文",
+    "back": "全部资讯",
+    "related": "更多资讯",
+    "sources": "消息来源",
+    "published": "发布日期",
+    "empty": "最新资讯即将更新。"
   }
 }

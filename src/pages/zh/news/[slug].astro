@@ -1,0 +1,10 @@
+---
+import Page from '../../news/[slug].astro';
+import { newsSlugs } from '../../../data/news';
+
+export function getStaticPaths() {
+  return newsSlugs.map((slug) => ({ params: { slug } }));
+}
+---
+
+<Page />
