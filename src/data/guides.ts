@@ -35,7 +35,7 @@ const en: Guide[] = [
         table: {
           head: ['', 'Indonesian maid', 'Filipino maid'],
           rows: [
-            ['Package price', 'RM12,888 + RM3,000 transport (Muslim); RM15,500 + RM5,000 transport (Christian / Catholic)', 'RM14,888, SST and transport included'],
+            ['Package price', 'RM1x,888 + RM3,000 transport (Muslim); RM1x,500 + RM5,000 transport (Christian / Catholic)', 'RM1x,888, SST and transport included'],
             ['Basic salary', 'RM1,500 per month', 'USD 500 per month (about RM2,100)'],
             ['Warranty', '6 months', '3 months'],
             ['Pay in lieu of rest day', 'RM87.50 per day', 'RM81 per day'],
@@ -177,7 +177,7 @@ const zh: Guide[] = [
         table: {
           head: ['', '印尼女佣', '菲律宾女佣'],
           rows: [
-            ['配套价格', 'RM12,888 + 交通费 RM3,000（穆斯林）；RM15,500 + 交通费 RM5,000（基督教／天主教）', 'RM14,888，已包含 SST 与交通费'],
+            ['配套价格', 'RM1x,888 + 交通费 RM3,000（穆斯林）；RM1x,500 + 交通费 RM5,000（基督教／天主教）', 'RM1x,888，已包含 SST 与交通费'],
             ['基本薪水', '每月 RM1,500', '每月 USD 500（约 RM2,100）'],
             ['保障期', '6 个月', '3 个月'],
             ['休息日补贴', '每天 RM87.50', '每天 RM81'],

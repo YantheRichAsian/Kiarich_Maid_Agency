@@ -22,12 +22,12 @@ const en: PackagePlan[] = [
     id: 'indonesian',
     name: 'Indonesian Maid Package',
     warranty: '6-month warranty',
-    priceFrom: 'RM12,888',
+    priceFrom: 'RM1x,888',
     prices: [
-      { label: 'Muslim maid', price: 'RM12,888', note: '+ RM3,000 transport fee' },
+      { label: 'Muslim maid', price: 'RM1x,888', note: '+ RM3,000 transport fee' },
       {
         label: 'Christian / Catholic maid',
-        price: 'RM15,500',
+        price: 'RM1x,500',
         note: '+ RM5,000 transport fee (includes one month of salary advance)',
       },
     ],
@@ -72,8 +72,8 @@ const en: PackagePlan[] = [
     id: 'filipino',
     name: 'Filipino Maid Package',
     warranty: '3-month warranty',
-    priceFrom: 'RM14,888',
-    prices: [{ label: 'All-inclusive package', price: 'RM14,888', note: 'SST and transport included' }],
+    priceFrom: 'RM1x,888',
+    prices: [{ label: 'All-inclusive package', price: 'RM1x,888', note: 'SST and transport included' }],
     facts: [
       { label: 'Basic salary', value: 'USD 500 per month (about RM2,100)' },
       { label: 'Rest day', value: 'One day per week, or RM81 per day in lieu' },
@@ -115,10 +115,10 @@ const zh: PackagePlan[] = [
     id: 'indonesian',
     name: '印尼女佣配套',
     warranty: '保障 6 个月',
-    priceFrom: 'RM12,888',
+    priceFrom: 'RM1x,888',
     prices: [
-      { label: '穆斯林女佣', price: 'RM12,888', note: '另加交通费 RM3,000' },
-      { label: '基督教／天主教女佣', price: 'RM15,500', note: '另加交通费 RM5,000（包含预支一个月薪水）' },
+      { label: '穆斯林女佣', price: 'RM1x,888', note: '另加交通费 RM3,000' },
+      { label: '基督教／天主教女佣', price: 'RM1x,500', note: '另加交通费 RM5,000（包含预支一个月薪水）' },
     ],
     facts: [
       { label: '基本薪水', value: '每月 RM1,500' },
@@ -150,8 +150,8 @@ const zh: PackagePlan[] = [
     id: 'filipino',
     name: '菲律宾女佣配套',
     warranty: '保障 3 个月',
-    priceFrom: 'RM14,888',
-    prices: [{ label: '全包配套', price: 'RM14,888', note: '已包含 SST 与交通费' }],
+    priceFrom: 'RM1x,888',
+    prices: [{ label: '全包配套', price: 'RM1x,888', note: '已包含 SST 与交通费' }],
     facts: [
       { label: '基本薪水', value: '每月 USD 500（约 RM2,100）' },
       { label: '休息日', value: '每周一天；若不休息，每天补贴 RM81' },
