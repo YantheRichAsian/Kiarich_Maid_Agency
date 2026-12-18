@@ -200,7 +200,7 @@
   "meta": {
     "home": {
       "title": "Trusted Maid Agency in Muar, Johor Since 2002",
-      "description": "Kiarich Maid Agency (Agensi Pekerjaan Kiarich Sdn Bhd) has helped Malaysian families hire Indonesian and Filipino maids since 2002 — for housekeeping, child care and elderly care. Clear package prices, warranty terms and support from our Muar, Johor office."
+      "description": "Kiarich Maid Agency (Agensi Pekerjaan Kiarich Sdn Bhd) has helped Malaysian families hire Indonesian and Filipino maids since 2002 — for housekeeping, child care and elderly care. All-inclusive packages, written warranty terms and support from our Muar, Johor office."
     },
     "about": {
       "title": "About Us — Maid Agency in Muar Since 2002",
@@ -255,7 +255,7 @@
   },
   "packagesPage": {
     "hero": "Packages & Warranty",
-    "heroSubtitle": "Clear prices, clear terms — know what you pay for before you start.",
+    "heroSubtitle": "Everything included, terms in writing — know what your package covers before you start.",
     "introTitle": "Maid Package Prices",
     "intro": "Our packages cover the paperwork, approvals and travel needed to bring your maid to Malaysia. Prices below are per maid.",
     "pricesTitle": "Package price",
@@ -274,7 +274,7 @@
   },
   "teaser": {
     "eyebrow": "Packages & Warranty",
-    "title": "Clear Prices, With Warranty Included",
+    "title": "All-Inclusive Packages, With Warranty",
     "subtitle": "Every package covers document submission, first-year levy, FOMEMA, visa, insurance and air ticket.",
     "from": "From",
     "salary": "Basic salary",

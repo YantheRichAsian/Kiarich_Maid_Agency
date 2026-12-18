@@ -50,10 +50,10 @@ const en: Area[] = [
     slug: 'maid-agency-johor',
     name: 'Johor',
     title: 'Maid Agency in Johor',
-    subtitle: 'A Johor-based agency helping families hire with clear prices and warranty terms.',
+    subtitle: 'A Johor-based agency helping families hire with all-inclusive packages and warranty terms.',
     metaTitle: 'Maid Agency in Johor — Indonesian & Filipino Maids',
     metaDescription:
-      'Kiarich Maid Agency is a Johor maid agency based in Muar, established in 2002. Indonesian and Filipino maids for housekeeping, child care and elderly care, with clear package prices.',
+      'Kiarich Maid Agency is a Johor maid agency based in Muar, established in 2002. Indonesian and Filipino maids for housekeeping, child care and elderly care, with all-inclusive packages.',
     heading: 'A Johor agency with more than 20 years of experience',
     body: [
       'Kiarich is a Johor company: Agensi Pekerjaan Kiarich Sdn Bhd was incorporated in 2002 and is based in Muar. We help families across Johor hire Indonesian and Filipino maids for housekeeping, child care and elderly care.',
@@ -109,10 +109,10 @@ const zh: Area[] = [
     slug: 'maid-agency-johor',
     name: '柔佛',
     title: '柔佛女佣中介',
-    subtitle: '扎根柔佛的女佣中介，价格与保障条款清楚透明。',
+    subtitle: '扎根柔佛的女佣中介，配套全包，保障条款清楚透明。',
     metaTitle: '柔佛女佣中介｜印尼与菲律宾女佣',
     metaDescription:
-      'Kiarich 女佣中介是位于麻坡的柔佛女佣中介，成立于2002年，提供印尼与菲律宾女佣，负责家务、看护小孩与照顾老人，配套价格清楚。',
+      'Kiarich 女佣中介是位于麻坡的柔佛女佣中介，成立于2002年，提供印尼与菲律宾女佣，负责家务、看护小孩与照顾老人，配套全包。',
     heading: '超过 20 年经验的柔佛女佣中介',
     body: [
       'Kiarich 是一家柔佛公司：Agensi Pekerjaan Kiarich Sdn Bhd 于 2002 年注册成立，办公室设在麻坡。我们协助柔佛各地的家庭聘请印尼与菲律宾女佣，负责家务、看护小孩与照顾老人。',

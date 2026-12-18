@@ -200,7 +200,7 @@
   "meta": {
     "home": {
       "title": "麻坡柔佛女佣中介｜2002年成立，值得信赖",
-      "description": "Kiarich 女佣中介（Agensi Pekerjaan Kiarich Sdn Bhd）自2002年起协助马来西亚家庭聘请印尼与菲律宾女佣，提供家务、看护小孩与照顾老人服务。配套价格、保障条款清楚透明，麻坡办公室全程跟进。"
+      "description": "Kiarich 女佣中介（Agensi Pekerjaan Kiarich Sdn Bhd）自2002年起协助马来西亚家庭聘请印尼与菲律宾女佣，提供家务、看护小孩与照顾老人服务。配套全包、保障条款白纸黑字，麻坡办公室全程跟进。"
     },
     "about": {
       "title": "关于我们｜2002年成立的麻坡女佣中介",
@@ -255,7 +255,7 @@
   },
   "packagesPage": {
     "hero": "配套与保障",
-    "heroSubtitle": "价格清楚、条款清楚 — 开始之前就知道每一笔费用。",
+    "heroSubtitle": "配套全包、条款清楚 — 开始之前就知道配套包含什么。",
     "introTitle": "女佣配套价格",
     "intro": "我们的配套涵盖女佣来马所需的文件、审批与交通安排。以下价格以每位女佣计算。",
     "pricesTitle": "配套价格",
@@ -274,7 +274,7 @@
   },
   "teaser": {
     "eyebrow": "配套与保障",
-    "title": "价格透明，附带保障",
+    "title": "全包配套，附带保障",
     "subtitle": "每个配套都包含文件呈交、第一年人头税、FOMEMA 体检、签证、保险与机票。",
     "from": "起价",
     "salary": "基本薪水",
